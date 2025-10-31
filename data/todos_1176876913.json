@@ -1,0 +1,65 @@
+[
+    {
+        "id": "1",
+        "title": "Build and Integrate Website Chatbot",
+        "description": "Complete a project on building a chatbot to be integrated into a website.",
+        "priority": "medium",
+        "completed": false,
+        "created_at": "2025-10-31T15:02:29.096226",
+        "updated_at": "2025-10-31T15:02:29.096232"
+    },
+    {
+        "id": "2",
+        "title": "Review and clean my inbox",
+        "description": "Respond to any important pending emails.",
+        "priority": "medium",
+        "completed": false,
+        "created_at": "2025-10-31T15:05:21.926443",
+        "updated_at": "2025-10-31T15:05:21.926449"
+    },
+    {
+        "id": "3",
+        "title": "Organize files on my laptop",
+        "description": "So work folders are easy to navigate.",
+        "priority": "medium",
+        "completed": false,
+        "created_at": "2025-10-31T15:05:21.939483",
+        "updated_at": "2025-10-31T15:05:21.939487"
+    },
+    {
+        "id": "4",
+        "title": "Plan tomorrow\u2019s schedule so I have clarity on key priorities.",
+        "description": "",
+        "priority": "high",
+        "completed": false,
+        "created_at": "2025-10-31T15:08:37.738735",
+        "updated_at": "2025-10-31T15:08:37.738740"
+    },
+    {
+        "id": "5",
+        "title": "Work on the portfolio website structure",
+        "description": "Finalize the layout for the homepage.",
+        "priority": "high",
+        "completed": false,
+        "created_at": "2025-10-31T15:10:47.226869",
+        "updated_at": "2025-10-31T15:10:47.226874"
+    },
+    {
+        "id": "6",
+        "title": "Revise one GATE topic",
+        "description": "To reinforce memory.",
+        "priority": "medium",
+        "completed": false,
+        "created_at": "2025-10-31T15:10:47.229110",
+        "updated_at": "2025-10-31T15:10:47.229125"
+    },
+    {
+        "id": "7",
+        "title": "Drink at least 2\u20133 liters of water throughout the day",
+        "description": "",
+        "priority": "low",
+        "completed": false,
+        "created_at": "2025-10-31T15:10:47.241181",
+        "updated_at": "2025-10-31T15:10:47.241185"
+    }
+]
